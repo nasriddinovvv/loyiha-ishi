@@ -1,0 +1,157 @@
+*{
+   list-style: none;
+   text-decoration: none;
+   color: inherit;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px 20px 0px 20px;
+}
+
+.hert{
+    background-color: red;
+    padding: 2px 7px 2px 7px;
+    border-radius: 50%;
+    color: white;
+    position: absolute;
+    right: 100px;
+    top: 25px;
+    z-index: 1;
+}
+
+.box .heart{
+    font-size: 30px;
+    position: relative;
+}
+
+.box .shop{
+    font-size: 25px;
+}
+
+.box .user{
+    font-size: 23px;
+}
+
+ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+ul li a:hover{
+    color: grey;
+    border-bottom: 1px solid grey;
+}
+
+.box{
+    gap: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.box input{
+    padding: 15px;
+    width: 250px;
+    position: relative;
+    background-color: rgb(242, 242, 242);
+    border: none;
+    border-radius: 5px;
+}
+
+.box .glass{
+    position: absolute;
+    right: 170px;
+    color: grey;
+    font-size: 20px;
+}
+
+
+
+.card {
+    display: flex;
+    flex-direction: column;                     
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+}
+
+
+ 
+.app{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+.card img {
+    width: 300px;
+    height: 200px; 
+    object-fit: contain;
+}
+
+.skidka {
+    color: black;
+    position: absolute;
+    top: 10px; 
+    left: 30px;
+    background-color: red;
+    padding: 2px 5px;
+    border-radius: 5px;
+}
+
+.old-price{
+    text-decoration: line-through;
+    color: black ;
+    opacity: 0.2;
+}
+
+.btn1 {
+    background-color: black;
+    color: white;
+    padding: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn1:active {
+    background-color: darkgray;
+    color: black;
+}
+
+
+.price-parent {
+  display: flex;
+  gap: 10px;          
+  align-items: center; 
+}
+
+.price{
+    color: red;
+}
+
+
+.parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.parent h2{
+    margin-left: 20px;
+}
+
+.parent button{
+    margin-right: 20px;
+    padding: 10px;
+    background-color: transparent;
+    border: 1px solid grey;
+    color: grey;
+}
+
+.parent button:active{
+    background-color: black;
+    color: white;
+}
